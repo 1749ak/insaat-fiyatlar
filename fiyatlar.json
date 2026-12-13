@@ -1,7 +1,7 @@
 {
   "versiyon": "2.0",
   "para_birimi": "TRY",
-  "lastUpdated": "2026-12-14T01:47:35+03:00",
+  "lastUpdated": "2026-12-14T01:56:52+03:00",
   "guncelleme_notu": "Türkiye güncel inşaat malzeme ve işçilik birim fiyatları (TL)",
   "gostergeler": {
     "demir_ton": 35300,
@@ -14,7 +14,7 @@
   "malzemeler": {
     "prefabrik": {
       "celik_9cm": 2060,
-      "celik_14cm": 2775,
+      "celik_14cm": 2780,
       "celik_c_sasi": 3340,
       "celik_npi_sasi": 4480,
       "betopan_18mm": 1630,
@@ -45,10 +45,10 @@
       "gazbeton_yigma": 1345,
       "dogal_tas": 2680,
       "hatil_tbdy_std": 1830,
-      "hatil_tbdy_plus": 2435,
+      "hatil_tbdy_plus": 2440,
       "yigma_plak_doseme": 3160,
       "yigma_asmolen_doseme": 3710,
-      "yigma_surekli_temel": 2035,
+      "yigma_surekli_temel": 2040,
       "yigma_radye_temel": 2810,
       "yigma_beton_merdiven": 87700,
       "yigma_celik_merdiven": 79600,
