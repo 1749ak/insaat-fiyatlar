@@ -1,0 +1,45 @@
+name: Günlük İnşaat Fiyatları Güncelleme
+
+on:
+  schedule:
+    # Her gün Türkiye saatiyle 09:00 (UTC 06:00)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Depoyu kontrol et (Checkout)
+        uses: actions/checkout@v4
+
+      - name: Node.js kurulumu
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Güncel kurları çek ve fiyatlar.json dosyasını güncelle
+        run: node scripts/update-prices.js
+
+      - name: Değişiklik varsa repoya otomatik commit ve push yap
+        run: |
+          if git diff --quiet fiyatlar.json; then
+            echo "fiyatlar.json dosyasında değişiklik yok, commit atlandı."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          TR_DATE=$(TZ='Europe/Istanbul' date '+%d.%m.%Y %H:%M')
+          git add fiyatlar.json
+          git commit -m "chore(prices): Günlük piyasa fiyatları güncellendi (${TR_DATE})"
+          git push
