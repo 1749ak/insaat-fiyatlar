@@ -1,15 +1,15 @@
 {
   "versiyon": "2.0",
   "para_birimi": "TRY",
-  "lastUpdated": "2026-12-26T15:11:06+03:00",
+  "lastUpdated": "2026-12-27T15:24:45+03:00",
   "guncelleme_notu": "Türkiye güncel inşaat malzeme ve işçilik birim fiyatları (TL)",
   "gostergeler": {
     "demir_ton": 35600,
     "beton_c30_m3": 4080,
     "cimento_torba_50kg": 315,
     "tugla_adet": 18.1,
-    "usd_tl": 51.64,
-    "eur_tl": 55.25
+    "usd_tl": 51.65,
+    "eur_tl": 55.27
   },
   "malzemeler": {
     "prefabrik": {
